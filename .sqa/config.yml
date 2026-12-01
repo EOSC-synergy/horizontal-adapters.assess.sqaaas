@@ -15,54 +15,54 @@ sqa_criteria:
     repos:
       github.com/madgeek-arc/horizontal-adapters git:
         commands:
-        - /usr/bin/env sh .sqa/script.brown_decisive_koala.sh
-        container: qc.acc_navy_empathetic_newt
+        - /usr/bin/env sh .sqa/script.ultramarine_worried_pegasus.sh
+        container: qc.acc_ceru_authentic_catfish
   QC.Doc:
     repos:
       github.com/madgeek-arc/horizontal-adapters find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.yellow_grateful_baboon.sh
-        container: qc.doc_dahlia_sarcastic_cheetah
+        - /usr/bin/env sh .sqa/script.currant_sweet_dugong.sh
+        container: qc.doc_vermilion_authentic_pelican
       github.com/madgeek-arc/horizontal-adapters git:
         commands:
-        - /usr/bin/env sh .sqa/script.storm_romantic_macaw.sh
-        container: qc.doc_cinnamon_positive_cockatoo
+        - /usr/bin/env sh .sqa/script.purple_happy_clownfish.sh
+        container: qc.doc_butter_reliable_rattlesnake
       github.com/madgeek-arc/horizontal-adapters markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.pearl_audacious_caiman.sh
-        container: qc.doc_ecru_careful_macaw
+        - /usr/bin/env sh .sqa/script.forest_determined_skunk.sh
+        container: qc.doc_thunder_rugged_capybara
   QC.Lic:
     repos:
       github.com/madgeek-arc/horizontal-adapters licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.green_innocent_hydra.sh
-        container: qc.lic_taupe_spirited_spren
+        - /usr/bin/env sh .sqa/script.periwinkle_funny_flamingo.sh
+        container: qc.lic_echelon_balanced_iguana
   QC.Sec:
     repos:
       github.com/madgeek-arc/horizontal-adapters bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.coral_resourceful_chinchilla.sh
-        container: qc.sec_blush_tranquil_parrot
+        - /usr/bin/env sh .sqa/script.sepia_passionate_walrus.sh
+        container: qc.sec_aquamarine_patient_chimpanzee
   QC.Sty:
     repos:
       github.com/madgeek-arc/horizontal-adapters checkstyle:
         commands:
-        - /usr/bin/env sh .sqa/script.mauve_decisive_kirin.sh
-        container: qc.sty_dusk_delighted_spren
+        - /usr/bin/env sh .sqa/script.jet_perky_starfish.sh
+        container: qc.sty_salmon_productive_barracuda
       github.com/madgeek-arc/horizontal-adapters flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.glacier_articulate_phoenix.sh
-        container: qc.sty_bronze_tranquil_seahorse
+        - /usr/bin/env sh .sqa/script.viridian_peaceful_tortoise.sh
+        container: qc.sty_plum_impulsive_nighthawk
   QC.Uni:
     repos:
       github.com/madgeek-arc/horizontal-adapters pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.gamboge_vigilant_flamingo.sh
-        container: qc.uni_pink_silly_jackal
+        - /usr/bin/env sh .sqa/script.dusk_witty_crow.sh
+        container: qc.uni_verdant_sincere_coyote
   QC.Ver:
     repos:
       github.com/madgeek-arc/horizontal-adapters get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.viridian_foolish_vulture.sh
-        container: qc.ver_echelon_bold_moth
+        - /usr/bin/env sh .sqa/script.cerise_intuitive_warthog.sh
+        container: qc.ver_pineapple_rugged_beaver
 timeout: 5400
